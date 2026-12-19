@@ -29,4 +29,5 @@ model FeedbackEvent {
 
   @@index([type])
   @@index([createdAt])
+  
 }
