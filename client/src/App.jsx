@@ -107,7 +107,6 @@ function App() {
 
       setReview(data.review);
       const rawMemories = data.memories?.results || [];
-
       const uniqueMemories = [];
       const seenMemories = new Set();
 
