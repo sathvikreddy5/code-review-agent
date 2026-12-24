@@ -1,7 +1,6 @@
 import { useState } from "react";
 import {
-  Brain,
-  Code2,
+  Brain,Code2,
   History,
   Send,
   Sparkles,
