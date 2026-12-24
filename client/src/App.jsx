@@ -1,8 +1,5 @@
 import { useState } from "react";
-import {
-  Brain,Code2,
-  History,
-  Send,
+import { Brain,Code2, History, Send,
   Sparkles,
   ShieldCheck,
   AlertTriangle,
